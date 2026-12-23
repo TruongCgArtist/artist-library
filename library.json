@@ -41,6 +41,51 @@
    ]
   },
   {
+   "id": "posable-cyborg",
+   "name": "Cyborg",
+   "category": "Posable",
+   "about": "A silver robot to pose",
+   "picture": "pictures/posable-cyborg.png",
+   "files": [
+    {
+     "name": "Cyborg.fbx",
+     "size": 4344992,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-cyborg/Cyborg.fbx",
+     "sha256": "2d304190c64375446d795b010707df601ea14065166ced9603fc98caf4211747"
+    },
+    {
+     "name": "cyborg_Color.png",
+     "size": 1226512,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-cyborg/cyborg_Color.png",
+     "sha256": "31f3f23732c4d28adf65ca15cf6da44b0e7cfcf5a4cc06502f97b745534b887f"
+    },
+    {
+     "name": "cyborg_Emissive.png",
+     "size": 35183,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-cyborg/cyborg_Emissive.png",
+     "sha256": "e6f148147d18ab7d8470dd51ef9b7ad39958ae55f6db7d31ac64be30b6aeab19"
+    },
+    {
+     "name": "cyborg_Metallic.png",
+     "size": 8575,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-cyborg/cyborg_Metallic.png",
+     "sha256": "3ea72adab41824a5fef4ccce96ed993b54329c1b40654d6c2e5696eda9d67d9c"
+    },
+    {
+     "name": "cyborg_Normal.png",
+     "size": 2462652,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-cyborg/cyborg_Normal.png",
+     "sha256": "5596598d478324c1717ac0ea28b36611d2707d5d558931ed3f98b71b2fb4908d"
+    },
+    {
+     "name": "cyborg_Roughness.png",
+     "size": 1012199,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-cyborg/cyborg_Roughness.png",
+     "sha256": "08d9f48f3c4d532d32b4e6867a4dbfea9122079b8a4bdb455bcd278a42a9d200"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
