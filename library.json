@@ -1,4 +1,26 @@
 {
  "version": 1,
- "assets": []
+ "assets": [
+  {
+   "id": "test-test-ring",
+   "name": "Test Ring",
+   "category": "Test",
+   "about": "A shape to test the library with.",
+   "picture": "pictures/test-test-ring.png",
+   "files": [
+    {
+     "name": "Test Ring.glb",
+     "size": 222088,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/test-test-ring/Test_Ring.glb",
+     "sha256": "0dd189ae6d5454bb1621e84455025ddee9fe8c01ba648e2ec649158d6bd84ff9"
+    },
+    {
+     "name": "textures/note file.txt",
+     "size": 41,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/test-test-ring/textures__note_file.txt",
+     "sha256": "c487fbcc1910c6752598207d3adeca7c5c06dcde84bb9abbf2c350d02e4bbc64"
+    }
+   ]
+  }
+ ]
 }
