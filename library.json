@@ -232,33 +232,33 @@
    "files": [
     {
      "name": "Male Arm Range of Motion 0.obj",
-     "size": 1390924,
+     "size": 2263479,
      "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_0.obj",
-     "sha256": "073c10c1e038460f083a216e143f0771487e98704455dbdc4c769d40992c7159"
+     "sha256": "ba50e046a504f32ea3ab1c066f888197e07a192524d3e00641e40cbd5b15d759"
     },
     {
      "name": "Male Arm Range of Motion 135.obj",
-     "size": 1385027,
+     "size": 2254822,
      "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_135.obj",
-     "sha256": "348a35a15d81368a59ed215272e3d969d59f22ef80a900b15b6fd4cc256f3526"
+     "sha256": "3dba0875732cbe7809d0dd0227787fdc20f4c2491456498fa473e281298562b5"
     },
     {
      "name": "Male Arm Range of Motion 180.obj",
-     "size": 1383767,
+     "size": 2253306,
      "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_180.obj",
-     "sha256": "372568cd2c33f8783bcdabc62500674b03398310881f0bafa6e3f1921a1efc8e"
+     "sha256": "c396b67ff7563b7161968e00fdc51707ccc5e201e37b3313cd2907e10a4447f0"
     },
     {
      "name": "Male Arm Range of Motion 45.obj",
-     "size": 1389969,
+     "size": 2262067,
      "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_45.obj",
-     "sha256": "76db71771a49e19a559c01cb8cc6e6a9a55b06b80c28164a5e590bb0c770b02f"
+     "sha256": "16b3f63ca13b04ab87b12c828eca4834bb9d26d9e6d6aaa330700a50f57c4fa5"
     },
     {
      "name": "Male Arm Range of Motion 90.obj",
-     "size": 1387989,
+     "size": 2259851,
      "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_90.obj",
-     "sha256": "6f0632bd7022493131602c74dd861049895bacaa4a62241c99911a4b42a0aa0d"
+     "sha256": "3982385f372a301524f3fdf3991a1a42815a4d4a447994eed34c6d7ada6f7c49"
     }
    ]
   },
