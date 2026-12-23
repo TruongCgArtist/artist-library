@@ -263,6 +263,21 @@
    ]
   },
   {
+   "id": "sculptures-male-leg-bent",
+   "name": "Male Leg Bent",
+   "category": "Sculptures",
+   "about": "Anatomy study",
+   "picture": "pictures/sculptures-male-leg-bent.png",
+   "files": [
+    {
+     "name": "Male Leg Bent.obj",
+     "size": 1342564,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-leg-bent/Male_Leg_Bent.obj",
+     "sha256": "c724b6e0e502c3315936390fe1b064c56a75c2937b348d7b5f97f64ab378ee6c"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
