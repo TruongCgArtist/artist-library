@@ -2,6 +2,45 @@
  "version": 1,
  "assets": [
   {
+   "id": "posable-blockout-dude",
+   "name": "Blockout Dude",
+   "category": "Posable",
+   "about": "Simple blocks for quick poses",
+   "picture": "pictures/posable-blockout-dude.png",
+   "files": [
+    {
+     "name": "BlockoutDudePosable.fbx",
+     "size": 835712,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-blockout-dude/BlockoutDudePosable.fbx",
+     "sha256": "b3d9938204af2ca9c6c87102704c60222a16a763f749df913be3a9a6493390f7"
+    },
+    {
+     "name": "blockoutDude_Color.png",
+     "size": 3107483,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-blockout-dude/blockoutDude_Color.png",
+     "sha256": "e08cad09f9fcfeea10c1987a2204a41d21073aad23fd595bfbf3fea0489d9ebf"
+    },
+    {
+     "name": "blockoutDude_Metallic.png",
+     "size": 2141907,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-blockout-dude/blockoutDude_Metallic.png",
+     "sha256": "24a8e1e11f423d293e5eae82e3dba9ff45217e0bc0d74af2764bdfb7e63443e0"
+    },
+    {
+     "name": "blockoutDude_Normal.png",
+     "size": 3752938,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-blockout-dude/blockoutDude_Normal.png",
+     "sha256": "5b59743c6bd4cda2a26fc10bedd19bf98962786db25670cefab735b25935bd60"
+    },
+    {
+     "name": "blockoutDude_Roughness.png",
+     "size": 1624823,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-blockout-dude/blockoutDude_Roughness.png",
+     "sha256": "8c303a06d05dc8db0b27caf66fe28f0ee836f84e01d003eebcdc79c495a52702"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
