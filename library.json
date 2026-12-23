@@ -86,6 +86,45 @@
    ]
   },
   {
+   "id": "posable-dog-big-shapes",
+   "name": "Dog Big Shapes",
+   "category": "Posable",
+   "about": "The big forms of a dog",
+   "picture": "pictures/posable-dog-big-shapes.png",
+   "files": [
+    {
+     "name": "DogBigShapePosable.fbx",
+     "size": 772944,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-dog-big-shapes/DogBigShapePosable.fbx",
+     "sha256": "f6cb5da20daa2762b4f6d2dd6d6559f21786eaecf3d4908eb3230eb9b4c69aee"
+    },
+    {
+     "name": "DogBigShapes_Color.png",
+     "size": 253985,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-dog-big-shapes/DogBigShapes_Color.png",
+     "sha256": "9137623928a784fc0a53a8ae082e7a99e928b1ee30b21964adc16aac7e8c8dc6"
+    },
+    {
+     "name": "DogBigShapes_Metalic.png",
+     "size": 16934,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-dog-big-shapes/DogBigShapes_Metalic.png",
+     "sha256": "d12a73c00ee66e5951f42c03a4e2091cefbae814e8cd1609260a72377f84d9db"
+    },
+    {
+     "name": "DogBigShapes_Normal.png",
+     "size": 1238447,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-dog-big-shapes/DogBigShapes_Normal.png",
+     "sha256": "8854b24840b133328e010d08bb8193fa80a46cb684e00d799f0dd50048430dbe"
+    },
+    {
+     "name": "DogBigShapes_Roughness.jpg",
+     "size": 2726940,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-dog-big-shapes/DogBigShapes_Roughness.jpg",
+     "sha256": "60caa76a69a10a216927929e52f90b8121a8446819b206b2c3a92fe6d52d73b3"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
