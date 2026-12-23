@@ -248,6 +248,21 @@
    ]
   },
   {
+   "id": "sculptures-male-arm-relaxed",
+   "name": "Male Arm Relaxed",
+   "category": "Sculptures",
+   "about": "Anatomy study, palm half turned",
+   "picture": "pictures/sculptures-male-arm-relaxed.png",
+   "files": [
+    {
+     "name": "Male Arm Relaxed.obj",
+     "size": 1681121,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-relaxed/Male_Arm_Relaxed.obj",
+     "sha256": "69a54b8cfbffb39db85947ce876dd3b929b7506cb4f209a72d3cf3c5649efebb"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
