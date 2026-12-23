@@ -179,6 +179,21 @@
    ]
   },
   {
+   "id": "sculptures-female-sitting-pose",
+   "name": "Female Sitting Pose",
+   "category": "Sculptures",
+   "about": "A quick sculpt of a sitting pose, a thank-you for using Anastomia",
+   "picture": "pictures/sculptures-female-sitting-pose.png",
+   "files": [
+    {
+     "name": "Female Sitting Pose.obj",
+     "size": 7170368,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-female-sitting-pose/Female_Sitting_Pose.obj",
+     "sha256": "1bc3a4292db2c81913ab86df7091b1d32a207c2acbfb222a5dc09350cf725107"
+    }
+   ]
+  },
+  {
    "id": "sculptures-female-torso",
    "name": "Female Torso",
    "category": "Sculptures",
