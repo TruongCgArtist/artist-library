@@ -125,6 +125,45 @@
    ]
   },
   {
+   "id": "posable-traditional-mannequin",
+   "name": "Traditional Mannequin",
+   "category": "Posable",
+   "about": "The wooden artist mannequin",
+   "picture": "pictures/posable-traditional-mannequin.png",
+   "files": [
+    {
+     "name": "MannequinTraditional.fbx",
+     "size": 2410336,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-traditional-mannequin/MannequinTraditional.fbx",
+     "sha256": "7c0e11ad8620fc95b6ce5bceab8cf595f488037c7de37f0d948baa2f68bf6b70"
+    },
+    {
+     "name": "Mannequin_Color.png",
+     "size": 5403853,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-traditional-mannequin/Mannequin_Color.png",
+     "sha256": "5e27ec4136534ca3382381f42f07dca55124e7ee606aa9bd7b4994dc7b6834ac"
+    },
+    {
+     "name": "Mannequin_Metallic.png",
+     "size": 2162108,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-traditional-mannequin/Mannequin_Metallic.png",
+     "sha256": "9a8e1f778ecc525f88a4e4e41cee86f5e8907a5a5be9a8fd7ae9819d095e98c2"
+    },
+    {
+     "name": "Mannequin_Normal.png",
+     "size": 3953344,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-traditional-mannequin/Mannequin_Normal.png",
+     "sha256": "8d1fcc3e5e02b8f6839db0d3511caa886fdd2000bb015c055506824328ac5d77"
+    },
+    {
+     "name": "Mannequin_Roughness.png",
+     "size": 2616667,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/posable-traditional-mannequin/Mannequin_Roughness.png",
+     "sha256": "90ce320ba50084c5ea347cd1e92fbd85fba2289d6d643bb6aad09789cbb454ed"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
