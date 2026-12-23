@@ -293,6 +293,21 @@
    ]
   },
   {
+   "id": "sculptures-male-torso-arms-raised",
+   "name": "Male Torso Arms Raised",
+   "category": "Sculptures",
+   "about": "Anatomy study",
+   "picture": "pictures/sculptures-male-torso-arms-raised.png",
+   "files": [
+    {
+     "name": "Male Torso Arms Raised.obj",
+     "size": 5264026,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-torso-arms-raised/Male_Torso_Arms_Raised.obj",
+     "sha256": "01753ecc307649d742a04ee37f6e6cfb97207c480eb6a471b1b956a0b92441a2"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
