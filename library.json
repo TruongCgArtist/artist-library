@@ -278,6 +278,45 @@
    ]
   },
   {
+   "id": "sculptures-male-falling",
+   "name": "Male Falling",
+   "category": "Sculptures",
+   "about": "A falling figure, painted like an old statue. A thank-you for using Anastomia",
+   "picture": "pictures/sculptures-male-falling.png",
+   "files": [
+    {
+     "name": "Falling_Color.jpg",
+     "size": 4335434,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-falling/Falling_Color.jpg",
+     "sha256": "6615ab78da722a1f63dd6927a05022fd7f9c83cde7497e6847cdceefcfce30ad"
+    },
+    {
+     "name": "Falling_Normal.jpg",
+     "size": 5402977,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-falling/Falling_Normal.jpg",
+     "sha256": "2a0ef8e28e5246c2b35d876e58e2dde0813cc99d4c33f3aafa55b817a86eee0e"
+    },
+    {
+     "name": "Falling_Roughness.jpg",
+     "size": 1367297,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-falling/Falling_Roughness.jpg",
+     "sha256": "4517e1289a36d21aaebf90e1f75ce86cf49e6770794489fecd340ac45ec140b5"
+    },
+    {
+     "name": "Male Falling.mtl",
+     "size": 111,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-falling/Male_Falling.mtl",
+     "sha256": "3d7b9cc90fcceee58c378cafb18f186d01da625a55ee015d1d60af5f0d727cb6"
+    },
+    {
+     "name": "Male Falling.obj",
+     "size": 18979999,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-falling/Male_Falling.obj",
+     "sha256": "0dfda63b8c5952d76043b1ae9218dc965dcf012dc4a56976f99ca31aa08d4d8c"
+    }
+   ]
+  },
+  {
    "id": "sculptures-male-leg-bent",
    "name": "Male Leg Bent",
    "category": "Sculptures",
