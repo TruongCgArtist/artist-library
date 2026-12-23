@@ -179,6 +179,21 @@
    ]
   },
   {
+   "id": "sculptures-female-torso",
+   "name": "Female Torso",
+   "category": "Sculptures",
+   "about": "Anatomy study",
+   "picture": "pictures/sculptures-female-torso.png",
+   "files": [
+    {
+     "name": "Female Torso.obj",
+     "size": 1857299,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-female-torso/Female_Torso.obj",
+     "sha256": "364a26ef44f5a9a472c04d6df6888e5ababad35032cb8b3fc792805f2573feb0"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
