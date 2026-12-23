@@ -278,6 +278,21 @@
    ]
   },
   {
+   "id": "sculptures-male-leg-straight",
+   "name": "Male Leg Straight",
+   "category": "Sculptures",
+   "about": "Anatomy study",
+   "picture": "pictures/sculptures-male-leg-straight.png",
+   "files": [
+    {
+     "name": "Male Leg Straight.obj",
+     "size": 1103814,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-leg-straight/Male_Leg_Straight.obj",
+     "sha256": "29e8dc940d9a7f79eca11edc68e5bc05e052869fcd90f4056f064a73bd2012ec"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
