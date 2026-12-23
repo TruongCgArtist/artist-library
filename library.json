@@ -209,6 +209,45 @@
    ]
   },
   {
+   "id": "sculptures-male-arm-range-of-motion",
+   "name": "Male Arm Range of Motion",
+   "category": "Sculptures",
+   "about": "Five torsos, the arms from 0 to 180 degrees",
+   "picture": "pictures/sculptures-male-arm-range-of-motion.png",
+   "files": [
+    {
+     "name": "Male Arm Range of Motion 0.obj",
+     "size": 1390924,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_0.obj",
+     "sha256": "073c10c1e038460f083a216e143f0771487e98704455dbdc4c769d40992c7159"
+    },
+    {
+     "name": "Male Arm Range of Motion 135.obj",
+     "size": 1385027,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_135.obj",
+     "sha256": "348a35a15d81368a59ed215272e3d969d59f22ef80a900b15b6fd4cc256f3526"
+    },
+    {
+     "name": "Male Arm Range of Motion 180.obj",
+     "size": 1383767,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_180.obj",
+     "sha256": "372568cd2c33f8783bcdabc62500674b03398310881f0bafa6e3f1921a1efc8e"
+    },
+    {
+     "name": "Male Arm Range of Motion 45.obj",
+     "size": 1389969,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_45.obj",
+     "sha256": "76db71771a49e19a559c01cb8cc6e6a9a55b06b80c28164a5e590bb0c770b02f"
+    },
+    {
+     "name": "Male Arm Range of Motion 90.obj",
+     "size": 1387989,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-range-of-motion/Male_Arm_Range_of_Motion_90.obj",
+     "sha256": "6f0632bd7022493131602c74dd861049895bacaa4a62241c99911a4b42a0aa0d"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
