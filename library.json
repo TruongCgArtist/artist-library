@@ -194,6 +194,21 @@
    ]
   },
   {
+   "id": "sculptures-male-arm-pronated",
+   "name": "Male Arm Pronated",
+   "category": "Sculptures",
+   "about": "Anatomy study, palm turned back",
+   "picture": "pictures/sculptures-male-arm-pronated.png",
+   "files": [
+    {
+     "name": "Male Arm Pronated.obj",
+     "size": 1014566,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-male-arm-pronated/Male_Arm_Pronated.obj",
+     "sha256": "1dbd040f449770abc9c51e0742a86ead157568b9cc0babc7b1af5123a787d0e7"
+    }
+   ]
+  },
+  {
    "id": "test-test-ring",
    "name": "Test Ring",
    "category": "Test",
