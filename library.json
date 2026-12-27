@@ -615,6 +615,21 @@
      "sha256": "ec7a71a393e104c111bd1911633a0a1ab56473469163a1f062a32cb4206a29f7"
     }
    ]
+  },
+  {
+   "id": "sculptures-waking-up",
+   "name": "Waking Up",
+   "category": "Sculptures",
+   "about": "Lying female pose study",
+   "picture": "pictures/sculptures-waking-up.png",
+   "files": [
+    {
+     "name": "Waking Up.obj",
+     "size": 6851081,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-waking-up/Waking_Up.obj",
+     "sha256": "5acf71ec5418ce666283a70c1883765de2913dcf321542e0a649ba62af6df09a"
+    }
+   ]
   }
  ]
 }
