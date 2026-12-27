@@ -495,6 +495,21 @@
      "sha256": "8a0b11058dfe5e0615bd70d2ee2437a7080a6cbba89f187f9e6f5702fead79af"
     }
    ]
+  },
+  {
+   "id": "sculptures-meaning-of-life",
+   "name": "Meaning of Life",
+   "category": "Sculptures",
+   "about": "Crouching male figure study",
+   "picture": "pictures/sculptures-meaning-of-life.png",
+   "files": [
+    {
+     "name": "Meaning of Life.obj",
+     "size": 7619252,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-meaning-of-life/Meaning_of_Life.obj",
+     "sha256": "a8a09f24e5976242f672c4153762b5022ee4fc85315661aeca928f4055a4895d"
+    }
+   ]
   }
  ]
 }
