@@ -194,6 +194,21 @@
    ]
   },
   {
+   "id": "sculptures-female-arm-raised",
+   "name": "Female Arm Raised",
+   "category": "Sculptures",
+   "about": "Standing female figure with arms raised overhead",
+   "picture": "pictures/sculptures-female-arm-raised.png",
+   "files": [
+    {
+     "name": "Female Arm Raised.obj",
+     "size": 4418075,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-female-arm-raised/Female_Arm_Raised.obj",
+     "sha256": "e301fe43d575b39fdf8630e529e2ca6c8453330335e7cfee38a077f31bb164bd"
+    }
+   ]
+  },
+  {
    "id": "sculptures-female-hand-balancing",
    "name": "Female Hand Balancing",
    "category": "Sculptures",
