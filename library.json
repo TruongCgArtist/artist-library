@@ -630,6 +630,21 @@
      "sha256": "5acf71ec5418ce666283a70c1883765de2913dcf321542e0a649ba62af6df09a"
     }
    ]
+  },
+  {
+   "id": "sculptures-why-shoot-me",
+   "name": "Why Shoot Me",
+   "category": "Sculptures",
+   "about": "Two-figure dramatic composition study",
+   "picture": "pictures/sculptures-why-shoot-me.png",
+   "files": [
+    {
+     "name": "Why Shoot Me.obj",
+     "size": 9223321,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-why-shoot-me/Why_Shoot_Me.obj",
+     "sha256": "acb711d05abdc9107a9ada935aa1bb529efb4b760800a852a20de2d245fd2a66"
+    }
+   ]
   }
  ]
 }
