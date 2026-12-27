@@ -314,6 +314,21 @@
    ]
   },
   {
+   "id": "sculptures-jumping-pose",
+   "name": "Jumping Pose",
+   "category": "Sculptures",
+   "about": "Dynamic leaping female figure study",
+   "picture": "pictures/sculptures-jumping-pose.png",
+   "files": [
+    {
+     "name": "Jumping Pose.obj",
+     "size": 11515540,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-jumping-pose/Jumping_Pose.obj",
+     "sha256": "d244677900c0322361d1bf9a5f831e111f61d70ac726f437732ff6cff9d01652"
+    }
+   ]
+  },
+  {
    "id": "sculptures-male-arm-pronated",
    "name": "Male Arm Pronated",
    "category": "Sculptures",
