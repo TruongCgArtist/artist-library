@@ -645,6 +645,21 @@
      "sha256": "acb711d05abdc9107a9ada935aa1bb529efb4b760800a852a20de2d245fd2a66"
     }
    ]
+  },
+  {
+   "id": "sculptures-woman-head",
+   "name": "Woman Head",
+   "category": "Sculptures",
+   "about": "Female head and shoulder bust study",
+   "picture": "pictures/sculptures-woman-head.png",
+   "files": [
+    {
+     "name": "Woman Head.obj",
+     "size": 8933793,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-woman-head/Woman_Head.obj",
+     "sha256": "fde69bdacb3f2ac057b356ab785b96d06a87d07839ade3f1a605e1f77eb7397b"
+    }
+   ]
   }
  ]
 }
