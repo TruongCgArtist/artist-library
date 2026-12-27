@@ -179,6 +179,21 @@
    ]
   },
   {
+   "id": "sculptures-drinking-tea",
+   "name": "Drinking Tea",
+   "category": "Sculptures",
+   "about": "Seated female sculpture holding a cup with butterflies",
+   "picture": "pictures/sculptures-drinking-tea.png",
+   "files": [
+    {
+     "name": "Drinking Tea.obj",
+     "size": 11415204,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-drinking-tea/Drinking_Tea.obj",
+     "sha256": "4349475aaa91942ad7bc7226280d6eee53400d6fdda2b45136b8ff0241a330c0"
+    }
+   ]
+  },
+  {
    "id": "sculptures-female-hand-balancing",
    "name": "Female Hand Balancing",
    "category": "Sculptures",
