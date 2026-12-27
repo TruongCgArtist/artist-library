@@ -510,6 +510,21 @@
      "sha256": "a8a09f24e5976242f672c4153762b5022ee4fc85315661aeca928f4055a4895d"
     }
    ]
+  },
+  {
+   "id": "sculptures-on-one-knee",
+   "name": "On One Knee",
+   "category": "Sculptures",
+   "about": "Two-figure fantasy sculpture with ribbons",
+   "picture": "pictures/sculptures-on-one-knee.png",
+   "files": [
+    {
+     "name": "On One Knee.obj",
+     "size": 4637146,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-on-one-knee/On_One_Knee.obj",
+     "sha256": "45174241bb1d4a4247e0442e619997e6eddfc3c505ac70923e174341cbd462fa"
+    }
+   ]
   }
  ]
 }
