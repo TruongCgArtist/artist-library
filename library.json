@@ -600,6 +600,21 @@
      "sha256": "2b93d29f5ab986e9385bae5cb74af0ee95e834ea1b5134f8eb0109ba4ce0393d"
     }
    ]
+  },
+  {
+   "id": "sculptures-thinking-pose",
+   "name": "Thinking Pose",
+   "category": "Sculptures",
+   "about": "Male torso study with hands on head",
+   "picture": "pictures/sculptures-thinking-pose.png",
+   "files": [
+    {
+     "name": "Thinking Pose.obj",
+     "size": 7570141,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-thinking-pose/Thinking_Pose.obj",
+     "sha256": "ec7a71a393e104c111bd1911633a0a1ab56473469163a1f062a32cb4206a29f7"
+    }
+   ]
   }
  ]
 }
