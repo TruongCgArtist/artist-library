@@ -525,6 +525,21 @@
      "sha256": "45174241bb1d4a4247e0442e619997e6eddfc3c505ac70923e174341cbd462fa"
     }
    ]
+  },
+  {
+   "id": "sculptures-pick-and-choose",
+   "name": "Pick and Choose",
+   "category": "Sculptures",
+   "about": "Standing female holding sphere and cube",
+   "picture": "pictures/sculptures-pick-and-choose.png",
+   "files": [
+    {
+     "name": "Pick and Choose.obj",
+     "size": 5156227,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-pick-and-choose/Pick_and_Choose.obj",
+     "sha256": "2a1bb49cb4a17dac0bca3c50f93dba44af6f84a4b543f55e603bfc35d4163ace"
+    }
+   ]
   }
  ]
 }
