@@ -269,6 +269,21 @@
    ]
   },
   {
+   "id": "sculptures-floating-pose",
+   "name": "Floating Pose",
+   "category": "Sculptures",
+   "about": "Floating female figure study",
+   "picture": "pictures/sculptures-floating-pose.png",
+   "files": [
+    {
+     "name": "Floating Pose.obj",
+     "size": 4491028,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-floating-pose/Floating_Pose.obj",
+     "sha256": "e653a32e6ea91b6ac1e108569d9165d2ed3fd409a8745a1834ef44cff4d6c9d0"
+    }
+   ]
+  },
+  {
    "id": "sculptures-male-arm-pronated",
    "name": "Male Arm Pronated",
    "category": "Sculptures",
