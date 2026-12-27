@@ -570,6 +570,21 @@
      "sha256": "80fe3cfba70abf52776365733cf09ed605676c466572223134133cc64e16b04f"
     }
    ]
+  },
+  {
+   "id": "sculptures-struggle-to-find-love",
+   "name": "Struggle to Find Love",
+   "category": "Sculptures",
+   "about": "Standing male anatomy study",
+   "picture": "pictures/sculptures-struggle-to-find-love.png",
+   "files": [
+    {
+     "name": "Struggle to Find Love.obj",
+     "size": 6746495,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-struggle-to-find-love/Struggle_to_Find_Love.obj",
+     "sha256": "5bb65583a326b57a6eb18a78c539cc4064a1107e1b1f73a778e185f1b855b733"
+    }
+   ]
   }
  ]
 }
