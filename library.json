@@ -209,6 +209,21 @@
    ]
   },
   {
+   "id": "sculptures-female-chin-raised",
+   "name": "Female Chin Raised",
+   "category": "Sculptures",
+   "about": "Standing female pose with chin and arm raised",
+   "picture": "pictures/sculptures-female-chin-raised.png",
+   "files": [
+    {
+     "name": "Female Chin Raised.obj",
+     "size": 9159911,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-female-chin-raised/Female_Chin_Raised.obj",
+     "sha256": "c8cf84538ce2f91f5f94e19bdb06091f0227188dfb8d178a36053c3359b496bb"
+    }
+   ]
+  },
+  {
    "id": "sculptures-female-hand-balancing",
    "name": "Female Hand Balancing",
    "category": "Sculptures",
