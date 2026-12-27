@@ -555,6 +555,21 @@
      "sha256": "e84dcf06f9a652871329d92bf9dea9182e5f368740336b7a3860d0457d161b29"
     }
    ]
+  },
+  {
+   "id": "sculptures-standing-female",
+   "name": "Standing Female",
+   "category": "Sculptures",
+   "about": "Neutral standing female anatomy study",
+   "picture": "pictures/sculptures-standing-female.png",
+   "files": [
+    {
+     "name": "Standing Female.obj",
+     "size": 4644735,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-standing-female/Standing_Female.obj",
+     "sha256": "80fe3cfba70abf52776365733cf09ed605676c466572223134133cc64e16b04f"
+    }
+   ]
   }
  ]
 }
