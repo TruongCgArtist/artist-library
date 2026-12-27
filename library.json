@@ -284,6 +284,21 @@
    ]
   },
   {
+   "id": "sculptures-holding-sphere",
+   "name": "Holding Sphere",
+   "category": "Sculptures",
+   "about": "Standing figure study holding a sphere overhead",
+   "picture": "pictures/sculptures-holding-sphere.png",
+   "files": [
+    {
+     "name": "Holding Sphere.obj",
+     "size": 11327036,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-holding-sphere/Holding_Sphere.obj",
+     "sha256": "3801df841b31edfd155aba169da0cb84a74f14adca6198ed6c83914309130152"
+    }
+   ]
+  },
+  {
    "id": "sculptures-male-arm-pronated",
    "name": "Male Arm Pronated",
    "category": "Sculptures",
