@@ -299,6 +299,21 @@
    ]
   },
   {
+   "id": "sculptures-horned-bust",
+   "name": "Horned Bust",
+   "category": "Sculptures",
+   "about": "Fantasy horned female bust study",
+   "picture": "pictures/sculptures-horned-bust.png",
+   "files": [
+    {
+     "name": "Horned Bust.obj",
+     "size": 8988245,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-horned-bust/Horned_Bust.obj",
+     "sha256": "5c0eed7b8c93692ecccaf38e9684150296a4c984836528047cef9cfeb022b4f5"
+    }
+   ]
+  },
+  {
    "id": "sculptures-male-arm-pronated",
    "name": "Male Arm Pronated",
    "category": "Sculptures",
