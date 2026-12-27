@@ -329,6 +329,21 @@
    ]
   },
   {
+   "id": "sculptures-looking-back",
+   "name": "Looking Back",
+   "category": "Sculptures",
+   "about": "Reclining figure looking back",
+   "picture": "pictures/sculptures-looking-back.png",
+   "files": [
+    {
+     "name": "Looking Back.obj",
+     "size": 4230650,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-looking-back/Looking_Back.obj",
+     "sha256": "eeda306b70b3fd507fb82bdd34ef74c1e5c043f60911504a6dc493fd0beb89bd"
+    }
+   ]
+  },
+  {
    "id": "sculptures-male-arm-pronated",
    "name": "Male Arm Pronated",
    "category": "Sculptures",
