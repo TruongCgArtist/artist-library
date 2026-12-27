@@ -585,6 +585,21 @@
      "sha256": "5bb65583a326b57a6eb18a78c539cc4064a1107e1b1f73a778e185f1b855b733"
     }
    ]
+  },
+  {
+   "id": "sculptures-study-man",
+   "name": "Study Man",
+   "category": "Sculptures",
+   "about": "Male upper-body and torso anatomy study",
+   "picture": "pictures/sculptures-study-man.png",
+   "files": [
+    {
+     "name": "Study Man.obj",
+     "size": 9084839,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-study-man/Study_Man.obj",
+     "sha256": "2b93d29f5ab986e9385bae5cb74af0ee95e834ea1b5134f8eb0109ba4ce0393d"
+    }
+   ]
   }
  ]
 }
