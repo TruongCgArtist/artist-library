@@ -164,6 +164,21 @@
    ]
   },
   {
+   "id": "sculptures-cold-pose",
+   "name": "Cold Pose",
+   "category": "Sculptures",
+   "about": "Standing female figure wrapped in a cold pose",
+   "picture": "pictures/sculptures-cold-pose.png",
+   "files": [
+    {
+     "name": "Cold Pose.obj",
+     "size": 6143537,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-cold-pose/Cold_Pose.obj",
+     "sha256": "eaa943df1ee10139def12d6cf1aa93c15a07130f29a673eb8833d552f4c3a40a"
+    }
+   ]
+  },
+  {
    "id": "sculptures-female-hand-balancing",
    "name": "Female Hand Balancing",
    "category": "Sculptures",
