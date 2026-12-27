@@ -540,6 +540,21 @@
      "sha256": "2a1bb49cb4a17dac0bca3c50f93dba44af6f84a4b543f55e603bfc35d4163ace"
     }
    ]
+  },
+  {
+   "id": "sculptures-reading-book",
+   "name": "Reading Book",
+   "category": "Sculptures",
+   "about": "Lying figure reading a book",
+   "picture": "pictures/sculptures-reading-book.png",
+   "files": [
+    {
+     "name": "Reading Book.obj",
+     "size": 5113586,
+     "url": "https://github.com/TruongCgArtist/artist-library/releases/download/sculptures-reading-book/Reading_Book.obj",
+     "sha256": "e84dcf06f9a652871329d92bf9dea9182e5f368740336b7a3860d0457d161b29"
+    }
+   ]
   }
  ]
 }
